@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --radius: 0.375rem;
+  }
+
+  .dark {
+    /* Perplexity-inspired dark theme with warm undertones */
+    --background: 220 13% 9%;          /* Deep charcoal like Perplexity */
+    --foreground: 220 13% 95%;         /* Clean white text */
+    --card: 220 13% 10%;               /* Slightly lighter cards */
+    --card-foreground: 220 13% 95%;    /* Card text */
+    --popover: 220 13% 10%;            /* Popover background */
+    --popover-foreground: 220 13% 95%; /* Popover text */
+    --primary: 220 13% 98%;            /* Primary elements */
+    --primary-foreground: 220 13% 9%;  /* Primary text */
+    --secondary: 220 13% 14%;          /* Secondary elements - like Perplexity sidebar */
+    --secondary-foreground: 220 13% 90%; /* Secondary text */
+    --muted: 220 13% 14%;              /* Muted backgrounds */
+    --muted-foreground: 220 9% 55%;    /* Muted text - like Perplexity's subtle labels */
+    --accent: 220 13% 16%;             /* Accent backgrounds */
+    --accent-foreground: 220 13% 95%;  /* Accent text */
+    --destructive: 0 62.8% 50%;        /* Error states */
+    --destructive-foreground: 0 0% 98%; /* Error text */
+    --border: 220 13% 16%;             /* Subtle borders like Perplexity */
+    --input: 220 13% 16%;              /* Input backgrounds */
+    --ring: 220 13% 50%;               /* Focus rings */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-inter;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  /* Vercel-inspired typography hierarchy */
+  h1 {
+    @apply text-2xl font-semibold tracking-tight;
+  }
+  
+  h2 {
+    @apply text-xl font-semibold tracking-tight;
+  }
+  
+  h3 {
+    @apply text-lg font-semibold;
+  }
+  
+  /* Perplexity-inspired subtle text styles */
+  .text-subtle {
+    @apply text-muted-foreground text-sm;
+  }
+  
+  .text-label {
+    @apply text-muted-foreground text-xs font-medium uppercase tracking-wider;
+  }
+}
